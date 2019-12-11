@@ -9,7 +9,7 @@
 * Install Pipenv: `pip install -U pipenv` (only needs to be ran once)
 * Install dependencies: `pipenv install --dev` (only needs to be ran once)
 * Start Pipenv shell: `pipenv shell` (needs to be ran every time you return to this terminal)
-* Create a new user and database in your local MySQL Server. You can execute the following SQL statements to create the user and database as defined in `CodeChallenge/config.py`. 
+* Create a new user and database in your local MySQL Server. You can execute the following SQL statements (as the root MySQL user) to create the user and database as defined in `CodeChallenge/config.py`. 
 
 ```mysql
 CREATE DATABASE code_challenge_local;
