@@ -24,7 +24,7 @@ FLASK_ENV="development"
 FLASK_APP="application.py"
 FLASK_DEBUG=1
 ```
-* Run `flask initdb` to create tables in MySQL using the models as defined in `CodeChallenge/models.py` (only needs to be ran once)
+* Run `flask db init` to create tables in MySQL using the models as defined in `CodeChallenge/models.py` (only needs to be ran once)
 * Run `flask run` to launch the backend API server
 
 ## Development workflow with git
