@@ -36,9 +36,8 @@ NOTE: Before pushing any changes to this repository, create a new branch with gi
 
 # Dev Setup ( vue ) 
 
-Ensure vue-cli installed globally with either npm or yarn
+Ensure vue-cli installed globally with either yarn. Do not commit a package-lock if you use npm for some reason. 
 
-- `npm install -g @vue/cli`
 - `yarn global add @vue/cli`
 
 
