@@ -4,7 +4,7 @@
 * A recent version of NodeJS
 * MySQL (optional but recommended)
 
-# Dev Setup
+# Dev Setup ( Python ) 
 * Clone repository with `git clone https://github.com/codewizardshq/code-challenge.git`
 * Install Pipenv: `pip install -U pipenv` (only needs to be ran once)
 * Install dependencies: `pipenv install --dev` (only needs to be ran once)
@@ -33,3 +33,36 @@ NOTE: Before pushing any changes to this repository, create a new branch with gi
 * Creating a new branch: `git switch -c 'feature-some-new-feature'`
 * Make and commit some changes with: `git commit -am 'added some new feature'`
 * Push changes and create a new PR with GitHub: `git branch --set-upstream-to origin/feature-some-new-feature`
+
+# Dev Setup ( vue ) 
+
+Ensure vue-cli installed globally with either npm or yarn
+
+- `npm install -g @vue/cli`
+- `yarn global add @vue/cli`
+
+
+Ensure vue-ui installed globally
+
+
+```
+yarn install
+```
+
+## Serving
+
+### Use vue-ui ( recommended )
+
+```
+vue-ui
+```
+
+### Use yarn
+```
+yarn serve
+```
+
+## Build for production
+```
+yarn build
+```
